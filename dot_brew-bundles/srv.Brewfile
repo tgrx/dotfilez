@@ -1,6 +1,5 @@
 # Bundle for server
 
-brew "cloudflared"
 brew "direnv"
 brew "ffmpeg"
 brew "go-task"
