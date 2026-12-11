@@ -5,6 +5,7 @@ cursor-style = "block_hollow"
 font-family = "FiraCode-Retina"
 font-family-italic = "Iosevka-Term-Curly-Italic"
 font-size = 14
+keybind = super+k=reset
 macos-titlebar-style = "native"
 scrollback-limit = 10000
 selection-background = "F000F0"
@@ -17,3 +18,4 @@ window-padding-x = 7,3
 window-padding-y = 1,3
 window-save-state = "always"
 window-show-tab-bar = "always"
+
