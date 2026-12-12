@@ -1,0 +1,44 @@
+# --cookies ~/.yt-dlp/cookies.txt
+--cookies-from-browser firefox
+
+
+# 👉 Uncomment for video
+# --preset-alias mkv
+
+
+# 👉 Uncomment for audio
+--audio-format best
+--audio-quality 0
+--extract-audio
+--keep-video
+--preset-alias mp3
+
+
+--color always
+--convert-thumbnails jpg
+--embed-subs
+--embed-thumbnail
+--extractor-args "youtube:player-client=mweb;youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416"
+--force-keyframes-at-cuts
+--limit-rate 192k
+--mark-watched
+--no-abort-on-error
+--no-clean-info-json
+--output "%(id)s_%(title)s.%(ext)s"
+--paths "/Volumes/Elements/youtube/"
+--progress
+--progress-delta 15
+--restrict-filenames
+--retries 4
+--retry-sleep exp=49:240
+--retry-sleep fragment:exp=4:20
+--sleep-interval 1
+--socket-timeout 45
+--sponsorblock-remove sponsor,selfpromo,filler,interaction
+--throttled-rate 20k
+--trim-filenames 200
+--user-agent "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:159.0) Gecko/20100101 Firefox/159.0"
+--windows-filenames
+--write-description
+--write-info-json
+
