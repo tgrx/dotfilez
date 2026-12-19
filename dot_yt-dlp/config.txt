@@ -20,7 +20,7 @@
 --embed-thumbnail
 --extractor-args "youtube:player-client=mweb;youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416"
 --force-keyframes-at-cuts
---limit-rate 192k
+--limit-rate 256k
 --mark-watched
 --no-abort-on-error
 --no-clean-info-json
