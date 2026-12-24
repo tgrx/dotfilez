@@ -125,5 +125,5 @@ if output="$(mole completion zsh 2>/dev/null)"; then eval "$output"; fi
 
 
 # change PATH
-echo 'typeset -U path; path=("$HOME/.local/bin" $path)' >> ~/.zshrc
+typeset -U path; path=("$HOME/.local/bin" $path)
 
