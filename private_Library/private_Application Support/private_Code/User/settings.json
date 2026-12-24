@@ -1,19 +1,30 @@
 {
+  "[python]": {
+    "diffEditor.ignoreTrimWhitespace": false,
+    "editor.defaultColorDecorators": "never"
+  },
+  "chat.viewSessions.orientation": "stacked",
+  "docker.extension.dockerEngineAvailabilityPrompt": false,
   "editor.acceptSuggestionOnCommitCharacter": false,
   "editor.acceptSuggestionOnEnter": "smart",
   "editor.accessibilityPageSize": 12,
   "editor.accessibilitySupport": "off",
+  "editor.codeActionsOnSave": {},
   "editor.fontFamily": "Iosevka Curly",
   "editor.fontLigatures": true,
   "editor.fontSize": 14,
   "editor.guides.bracketPairs": true,
   "editor.inlineSuggest.edits.allowCodeShifting": "never",
+  "editor.inlineSuggest.enabled": false,
   "editor.inlineSuggest.fontFamily": "Comic Sans MS",
   "editor.inlineSuggest.syntaxHighlightingEnabled": false,
   "editor.mouseWheelZoom": true,
   "editor.quickSuggestionsDelay": 200,
   "editor.renderWhitespace": "trailing",
-  "editor.rulers": [80, 100],
+  "editor.rulers": [
+    80,
+    100
+  ],
   "editor.screenReaderAnnounceInlineSuggestion": false,
   "explorer.confirmDelete": false,
   "explorer.confirmDragAndDrop": false,
@@ -29,18 +40,28 @@
   "git.ignoreMissingGitWarning": true,
   "git.openRepositoryInParentFolders": "always",
   "git.suggestSmartCommit": false,
+  "github.copilot.enable": {
+    "*": false
+  },
   "github.copilot.renameSuggestions.triggerAutomatically": false,
   "json.schemaDownload.enable": true,
   "keyboard.touchbar.enabled": false,
+  "makefile.configureOnOpen": false,
   "python.analysis.autoSearchPaths": false,
   "python.analysis.extraPaths": [],
   "python.autoComplete.extraPaths": [],
   "python.terminal.activateEnvironment": false,
   "remote.autoForwardPortsSource": "hybrid",
+  "remote.extensionKind": {
+    "Continue.continue": [
+      "workspace"
+    ]
+  },
   "screencastMode.fontSize": 42,
   "screencastMode.keyboardOverlayTimeout": 500,
   "screencastMode.mouseIndicatorSize": 40,
   "screencastMode.verticalOffset": 10,
+  "svelte.ask-to-enable-ts-plugin": false,
   "telemetry.telemetryLevel": "off",
   "terminal.integrated.enablePersistentSessions": false,
   "terminal.integrated.fontFamily": "MesloLGS NF",
@@ -91,21 +112,5 @@
   "workbench.startupEditor": "none",
   "workbench.tree.indent": 20,
   "workbench.tree.renderIndentGuides": "always",
-  "zenMode.hideLineNumbers": false,
-  "docker.extension.dockerEngineAvailabilityPrompt": false,
-  "svelte.ask-to-enable-ts-plugin": false,
-  "makefile.configureOnOpen": false,
-  "editor.inlineSuggest.enabled": false,
-  "github.copilot.enable": {
-    "*": false
-  },
-  "chat.viewSessions.orientation": "stacked",
-  "[python]": {
-    
-    "diffEditor.ignoreTrimWhitespace": false,
-    "editor.defaultColorDecorators": "never"
-  },
-  "editor.codeActionsOnSave": {
-    
-  },
+  "zenMode.hideLineNumbers": false
 }
