@@ -52,11 +52,6 @@
   "python.autoComplete.extraPaths": [],
   "python.terminal.activateEnvironment": false,
   "remote.autoForwardPortsSource": "hybrid",
-  "remote.extensionKind": {
-    "Continue.continue": [
-      "workspace"
-    ]
-  },
   "screencastMode.fontSize": 42,
   "screencastMode.keyboardOverlayTimeout": 500,
   "screencastMode.mouseIndicatorSize": 40,
@@ -112,5 +107,12 @@
   "workbench.startupEditor": "none",
   "workbench.tree.indent": 20,
   "workbench.tree.renderIndentGuides": "always",
-  "zenMode.hideLineNumbers": false
+  "zenMode.hideLineNumbers": false,
+  "zoo-code.debug": false,
+  "zoo-code.allowedCommands": [
+    "git log",
+    "git diff",
+    "git show"
+  ],
+  "zoo-code.deniedCommands": []
 }
